@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>UAE Identity Poster</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #0b1b3b, #02111f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .paper {
+      background: #fffdf7;
+      width: 800px;
+      max-width: 95vw;
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      border: 6px solid #006b3f;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Decorative corner */
+    .paper::before {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle at center, #e00025, transparent 60%);
+      opacity: 0.4;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .title {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #222;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 4px;
+    }
+
+    .flag-container {
+      display: flex;
+      justify-content: center;
+      margin: 25px 0;
+    }
+
+    .flag {
+      display: flex;
+      width: 260px;
+      height: 160px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .flag-left {
+      width: 30%;
+      background: #e00025; /* Red */
+    }
+
+    .flag-right {
+      width: 70%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stripe-black {
+      flex: 1;
+      background: #000000;
+    }
+
+    .stripe-white {
+      flex: 1;
+      background: #ffffff;
+    }
+
+    .stripe-green {
+      flex: 1;
+      background: #009a44;
+    }
+
+    .content {
+      margin-top: 10px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #006b3f;
+      margin-bottom: 8px;
+      display: inline-block;
+      border-bottom: 2px solid #e00025;
+      padding-bottom: 2px;
+    }
+
+    ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 4px 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: #f3f7ff;
+      border: 1px solid #d0e2ff;
+      color: #004b8d;
+    }
+  </style>
+</head>
+<body>
+  <div class="paper">
+    <div class="header">
+      <div class="title">🇦🇪 UAE National Identity</div>
+      <div class="subtitle">Pride • Heritage • Tolerance • Unity</div>
+    </div>
+
+    <div class="flag-container">
+      <div class="flag">
+        <div class="flag-left"></div>
+        <div class="flag-right">
+          <div class="stripe-black"></div>
+          <div class="stripe-white"></div>
+          <div class="stripe-green"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="section-title">About UAE Identity</div>
+      <ul>
+        <li>The UAE identity is built on <strong>respect, generosity, and unity</strong>.</li>
+        <li>Emirati culture values <strong>hospitality, family, and community</strong> connections.</li>
+        <li>Heritage includes <strong>falconry, traditional dress, poetry, and desert life</strong>.</li>
+        <li>The UAE promotes <strong>tolerance and peaceful coexistence</strong> between many nationalities and religions.</li>
+        <li>Landmarks like the <strong>Sheikh Zayed Grand Mosque</strong> show the link between tradition and modern development.</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <span class="tag">Heritage</span>
+      <span class="tag">Tolerance</span>
+      <span class="tag">Unity</span>
+      <span class="tag">Pride</span>
+      <div style="margin-top: 8px;">Designed as a digital poster to explore UAE identity.</div>
+    </div>
+  </div>
+</body>
+</html>
+
+
+ 
